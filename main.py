@@ -7,7 +7,8 @@ easy to say after hearing it once, and it slides into any sentence
 where Monday would go ("see you on Dawn", "Dawn morning").
 
 Deterministic, standard library only, no network, no input.
-The output is one line, "Dawn", in /output/entry.txt.
+The output is one line, "Dawn", in /output/entry.txt, which satisfies
+the gate: UTF-8 text of 1 to 20 characters, a single word.
 """
 
 import os
